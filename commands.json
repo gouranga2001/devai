@@ -1,0 +1,12 @@
+{
+  "commands": {
+    "apache_logs": {
+      "description": "View apache error logs",
+      "command": "echo apache logs here"
+    },
+    "test": {
+      "description": "Test command",
+      "command": "echo hello from test"
+    }
+  }
+}
