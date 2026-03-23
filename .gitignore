@@ -1,0 +1,3 @@
+salesForceVectordb/
+*.bin
+*.sqlite3
